@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>easy web</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="heading">
+      <nav class="nav-bar">
+        <div class="nav-logo">
+          <a href="home.html">easy</a>
+        </div>
+
+        <div class="nav-items">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <!-- Changed from </heading> to </header> -->
+
+    <main>
+      <section class="hero-container">
+        <div class="hero-text">
+          <h1>Hi dear, I'm Adebule Joseph Oluwatomisin,</h1>
+          <h3>Your Favourite Full-Stack Developer</h3>
+          <p>My matriculation number is RUN/CMP/25/18604</p>
+          <p>
+            I am certified Full-Stack Developer, detail-oriented, and with over
+            5 years of experience in designing, developing, and maintaining
+            scalable web applications. Proficient in both front-end and back-end
+            technologies, with a strong focus on building high-performance,
+            user-centric solutions. Adept at collaborating with cross-functional
+            teams to deliver projects on time and within scope.
+          </p>
+          <p>
+            Bringing your ideas to life with clean code, intuitive design, and
+            seamless functionality. Whether you need a stunning website, a
+            powerful web application, or a custom digital solution, I'm here to
+            help you build it.
+          </p>
+          <div class="button">
+            <a href="#" class="hire-btn">Hire ME</a>
+            <!-- Added # to empty href -->
+            <a href="#" class="talk-btn">Let's Talk</a>
+            <!-- Added # to empty href -->
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="./images/joseph-adebule-02.png" alt="I-am-web-developer" />
+        </div>
+      </section>
+
+      <section class="service-container">
+        <h1 class="service">My Services</h1>
+        <div class="service-items">
+          <div class="service-card">
+            <img src="./images/joseph-adebule.jpeg" alt="Web Administrator" />
+            <div class="card-body">
+              <h3>Web Administrator</h3>
+              <p>I am a gold certified Web Developer</p>
+              <a href="#">Hire Me</a>
+              <!-- Added # -->
+            </div>
+          </div>
+          <div class="service-card">
+            <img
+              src="./images/joseph-adebule.jpeg"
+              alt="Database Administrator"
+            />
+            <div class="card-body">
+              <h3>Database Administrator</h3>
+              <p>I am a gold certified Database Administrator</p>
+              <a href="#">Hire Me</a>
+              <!-- Added # -->
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="./images/joseph-adebule.jpeg" alt="System Analyst" />
+            <div class="card-body">
+              <h3>System Analyst</h3>
+              <p>I am a gold certified System Analyst</p>
+              <a href="home.html">Hire Me</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="./images/joseph-adebule.jpeg" alt="Data Analyst" />
+            <div class="card-body">
+              <h3>Data Analyst</h3>
+              <p>I am a gold certified Data Analyst</p>
+              <a href="#">Hire Me</a>
+              <!-- Fixed broken link -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Removed extra </div> -->
+
+      <!--Contact-->
+      <section class="container">
+        <div class="map">
+          <h1>Get Direction</h1>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4702.175638668459!2d4.453123086688306!3d7.678565307908932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10382bf4cfc23a5d%3A0xdc6c4b4c1b582ddf!2sRedeemer&#39;s%20University%20Ede!5e0!3m2!1sen!2sng!4v1781166167519!5m2!1sen!2sng"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <div class="contact-form">
+          <h1>Contact Me</h1>
+          <form action="#" method="POST">
+            <!-- Added action and method -->
+            <div class="contact-input">
+              <input type="text" placeholder="First Name" required />
+              <!-- Fixed self-closing -->
+              <input type="text" placeholder="Last Name" required />
+              <!-- Fixed duplicate -->
+            </div>
+            <div class="contact-input">
+              <input type="email" placeholder="email" required />
+              <!-- Fixed self-closing -->
+              <input type="tel" placeholder="phone number" required />
+              <!-- Changed number to tel -->
+            </div>
+            <div class="contact-message">
+              <textarea
+                rows="5"
+                cols="20"
+                placeholder="Enter Your Message..."
+              ></textarea>
+              <!-- Reduced rows from 10 -->
+            </div>
+            <button type="submit" class="form-btn">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="social-links">
+          <a
+            href="https://facebook.com/yourusername"
+            target="_blank"
+            class="social-icon facebook"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a
+            href="https://wa.me/2348032562098"
+            target="_blank"
+            class="social-icon whatsapp"
+          >
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a
+            href="https://www.instagram.com/adebulejosepholuwatomisin?igsh=cjQ2aWI2ajlueHY0"
+            target="_blank"
+            class="social-icon instagram"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a
+            href="https://www.snapchat.com/add/adebulejoseph26?share_id=cwCJfREgheo&locale=en-US"
+            target="_blank"
+            class="social-icon snapchat"
+          >
+            <i class="fab fa-snapchat-ghost"></i>
+          </a>
+        </div>
+        <p class="foot">&copy; 2026. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
